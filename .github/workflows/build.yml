@@ -18,11 +18,10 @@ jobs:
           distribution: temurin
           java-version: 25
 
-      # Installs Gradle 9.4.1 directly, so no gradle-wrapper.jar is needed in the repo
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v4
         with:
-          gradle-version: 9.4.1
+          gradle-version: 9.6.0
 
       - name: Build
         run: gradle build --stacktrace
