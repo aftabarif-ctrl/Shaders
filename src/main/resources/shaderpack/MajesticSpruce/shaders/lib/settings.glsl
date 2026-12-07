@@ -1,0 +1,5 @@
+#define WIND_STRENGTH 1.0      //[0.0 0.5 1.0 1.5 2.0]
+#define SUNSET_STRENGTH 1.0    //[0.5 0.75 1.0 1.25 1.5]
+#define SHADOW_SOFTNESS 1.0    //[0.5 1.0 1.5 2.0]
+#define SUN_INTENSITY 1.0      //[0.75 1.0 1.25 1.5]
+#define SATURATION 1.08        //[0.9 1.0 1.08 1.15 1.25]

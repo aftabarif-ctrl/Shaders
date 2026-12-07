@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "majestic-spruce",
+  "version": "${version}",
+  "name": "Majestic Spruce",
+  "description": "Fuller spruce canopies, swaying wind, realistic sunlight and a warm evening glow. Bundles and auto-enables its shader (needs Iris + Sodium).",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": { "client": ["net.majesticspruce.MajesticSpruceClient"] },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~${mcversion}",
+    "iris": "*",
+    "sodium": "*"
+  }
+}
